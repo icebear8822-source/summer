@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visual Design Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #111318; color: #f3f4f6; line-height: 1.6; padding: 40px 20px; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header { margin-bottom: 36px; border-bottom: 1px solid #262b36; padding-bottom: 20px; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .sub { color: #9ca3af; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: #191d26; border: 1px solid #262b36; border-radius: 10px; overflow: hidden; }
+    .card img { width: 100%; height: 200px; object-fit: cover; display: block; background: #0d0f14; }
+    .meta { padding: 14px 16px; }
+    .title { font-size: 16px; font-weight: bold; margin-bottom: 4px; }
+    .desc { font-size: 13px; color: #9ca3af; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Visual &amp; Banner Portfolio</h1>
+      <p class="sub">Selected commercial graphic and promotional banner works.</p>
+    </header>
+    <main class="grid">
+      <article class="card">
+        <img src="work-01.webp" alt="Design Work 01" />
+        <div class="meta">
+          <div class="title">Campaign Banner 01</div>
+          <div class="desc">Key visual &amp; promotional layout</div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="work-02.webp" alt="Design Work 02" />
+        <div class="meta">
+          <div class="title">Campaign Banner 02</div>
+          <div class="desc">Display graphic asset</div>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
