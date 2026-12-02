@@ -5,6 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Batch AE01 — Promotional Banners | NORTHSTAR.</title>
   <style>
+    /* Featured 3-Banner Carousel */
+    .featured-carousel {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 1rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+    }
+
+    .carousel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .carousel-tag {
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .carousel-stage {
+      width: 100%;
+      aspect-ratio: 16 / 5;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #101218;
+      cursor: pointer;
+    }
+
+    .carousel-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease, opacity 0.25s ease;
+    }
+
+    .carousel-stage:hover img {
+      transform: scale(1.03);
+    }
+
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+
+    .carousel-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: none;
+      background: #374151;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .carousel-dot.active {
+      width: 24px;
+      background: var(--accent);
+    }
     :root {
       --bg: #0f1115;
       --card: #171a22;
@@ -309,7 +379,18 @@
     <div class="intro-note">
       A curated gallery of horizontal promotional banners organized into three layout groups. Hover over any card for a gentle lift and zoom preview, or click any banner to inspect it at full width.
     </div>
-
+<!-- 3 張 Banner 輪播區 -->
+    <section class="featured-carousel" aria-label="Featured Banners">
+      <div class="carousel-top">
+        <span class="carousel-tag">FEATURED HIGHLIGHTS</span>
+        <span id="carouselLabel">ae01-01</span>
+      </div>
+      <div class="carousel-stage" id="carouselStage">
+        <img id="carouselImg" src="ae01-01.webp" alt="Featured Banner" />
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+    
     <!-- 分類 1 -->
     <section class="group-section">
       <div class="group-header">
@@ -427,6 +508,52 @@
     function closeLightbox(e) {
       if (e.target.id === "lightbox") hideLightbox();
     }
+    // 任選 3 張你要輪播的 Banner（可自行改成 ae01-02.webp、ae01-06.webp 等）
+    const featuredBanners = [
+      { src: "ae01-01.webp", label: "ae01-01" },
+      { src: "ae01-03.webp", label: "ae01-03" },
+      { src: "ae01-07.webp", label: "ae01-07" }
+    ];
+
+    let currentSlide = Math.floor(Math.random() * featuredBanners.length);
+    const carouselImg = document.getElementById("carouselImg");
+    const carouselLabel = document.getElementById("carouselLabel");
+    const carouselStage = document.getElementById("carouselStage");
+    const carouselDots = document.getElementById("carouselDots");
+
+    function renderSlide(index) {
+      currentSlide = (index + featuredBanners.length) % featuredBanners.length;
+      const item = featuredBanners[currentSlide];
+      carouselImg.src = item.src;
+      carouselImg.alt = item.label;
+      carouselLabel.textContent = item.label;
+
+      document.querySelectorAll(".carousel-dot").forEach((dot, idx) => {
+        dot.classList.toggle("active", idx === currentSlide);
+      });
+    }
+
+    featuredBanners.forEach((_, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "carousel-dot";
+      btn.setAttribute("aria-label", "Slide " + (idx + 1));
+      btn.addEventListener("click", () => renderSlide(idx));
+      carouselDots.appendChild(btn);
+    });
+
+    carouselStage.addEventListener("click", () => {
+      const item = featuredBanners[currentSlide];
+      if (typeof openLightbox === "function") {
+        openLightbox(item.src, item.label);
+      }
+    });
+
+    renderSlide(currentSlide);
+    setInterval(() => {
+      renderSlide(currentSlide + 1);
+    }, 3500);
+    
   </script>
 </body>
 </html>
