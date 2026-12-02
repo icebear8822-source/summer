@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AE888 02 | NORTHSTAR.</title>
+  <title>Batch AE02 — Promotional Banners | NORTHSTAR.</title>
   <style>
     /* Featured 3-Banner Carousel */
     .featured-carousel {
@@ -75,6 +75,7 @@
       width: 24px;
       background: var(--accent);
     }
+
     :root {
       --bg: #0f1115;
       --card: #171a22;
@@ -501,8 +502,8 @@
     // 任選 3 張你要輪播的 Banner（可自行改成 ae02-02.webp、ae02-06.webp 等）
     const featuredBanners = [
       { src: "ae02-01.webp", label: "ae02-01" },
-      { src: "ae02-03.webp", label: "ae02-03" },
-      { src: "ae02-07.webp", label: "ae02-07" }
+      { src: "ae02-04.webp", label: "ae02-04" },
+      { src: "ae02-08.webp", label: "ae02-08" }
     ];
 
     let currentSlide = Math.floor(Math.random() * featuredBanners.length);
@@ -546,3 +547,21 @@
   </script>
 </body>
 </html>
+```
+
+---
+
+### 二、 首頁 `index.html` 怎麼連到這個 `ae02` 分頁？
+
+在根目錄的 `index.html` 裡，確認兩處都寫對：
+
+1. **`portfolioData` 裡的 `AE888 02` 物件：**
+   ```javascript
+   {
+     title: "AE888 02",
+     category: "visual",
+     categoryLabel: "Key Visual",
+     description: "High-contrast digital display banner designed for multi-format placements.",
+     image: "AE02.webp",
+     url: "ae02/wkae02.html"
+   },
