@@ -443,42 +443,42 @@ const portfolioData = [
     url: "#"
   }
 ];
-    const grid = document.getElementById("portfolioGrid");
-    const filterBtns = document.querySelectorAll(".filter-btn");
+const grid = document.getElementById("portfolioGrid");
+const filterBtns = document.querySelectorAll(".filter-btn");
 
-    function renderPortfolio(filter = "all") {
-      grid.innerHTML = "";
-      const filtered = filter === "all"
-        ? portfolioData
-        : portfolioData.filter(item => item.category === filter);
+function renderPortfolio(filter = "all") {
+  grid.innerHTML = "";
+  const filtered = filter === "all"
+    ? portfolioData
+    : portfolioData.filter(item => item.category === filter);
 
-      filtered.forEach(item => {
-        const card = document.createElement("article");
-        card.className = "card";
-        card.innerHTML = `
-          <div class="card-img-wrap">
-            <img src="${item.image}" alt="${item.title}" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-category">${item.categoryLabel}</span>
-            <h3 class="card-title">${item.title}</h3>
-            <p class="card-desc">${item.description}</p>
-            <a href="${item.image}" target="_blank" rel="noopener" class="card-link">View Original Asset &rarr;</a>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
-    }
+  filtered.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <a href="${item.url}" class="card-img-wrap" style="display:block;">
+        <img src="${item.image}" alt="${item.title}" loading="lazy">
+      </a>
+      <div class="card-body">
+        <span class="card-category">${item.categoryLabel}</span>
+        <h3 class="card-title"><a href="${item.url}">${item.title}</a></h3>
+        <p class="card-desc">${item.description}</p>
+        <a href="${item.url}" class="card-link">View Case &rarr;</a>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
 
-    filterBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderPortfolio(btn.dataset.filter);
-      });
-    });
+filterBtns.forEach(btn => {
+  btn.addEventListener("click", () => {
+    filterBtns.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderPortfolio(btn.dataset.filter);
+  });
+});
 
-    renderPortfolio();
+renderPortfolio();
   </script>
 </body>
 </html>
