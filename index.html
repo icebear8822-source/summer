@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>個人品牌與作品集 | Portfolio</title>
+  <title>Northstar Visual Studio | Digital &amp; Brand Portfolio</title>
   <style>
-    /* ================= 基礎變數與重置 ================= */
+    /* ================= Base Variables & Reset ================= */
     :root {
       --bg-color: #0f1115;
       --surface-color: #181b21;
@@ -30,7 +30,7 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg-color);
       color: var(--text-primary);
       line-height: 1.6;
@@ -44,7 +44,7 @@
       text-decoration: none;
     }
 
-    /* ================= 頁首 (Header) ================= */
+    /* ================= Header ================= */
     header {
       position: sticky;
       top: 0;
@@ -90,7 +90,7 @@
       color: var(--text-primary);
     }
 
-    /* ================= 主要內容區 ================= */
+    /* ================= Main Content ================= */
     main {
       flex: 1;
       max-width: var(--max-width);
@@ -99,7 +99,7 @@
       padding: 0 1.5rem;
     }
 
-    /* 簡易文字介紹區 (Hero Section) */
+    /* Hero Section */
     .hero {
       padding: 5rem 0 4rem;
       border-bottom: 1px solid var(--border-color);
@@ -127,7 +127,7 @@
     .hero p {
       font-size: 1.1rem;
       color: var(--text-secondary);
-      max-width: 650px;
+      max-width: 680px;
       margin-bottom: 2rem;
     }
 
@@ -165,7 +165,7 @@
       background-color: var(--surface-color);
     }
 
-    /* 作品集區塊 (Portfolio Section) */
+    /* Portfolio Section */
     .portfolio-section {
       padding: 4rem 0;
     }
@@ -290,7 +290,7 @@
       color: var(--accent-color);
     }
 
-    /* ================= 頁尾 (Footer) ================= */
+    /* ================= Footer ================= */
     footer {
       border-top: 1px solid var(--border-color);
       background-color: #0b0c0f;
@@ -313,22 +313,19 @@
       color: var(--text-secondary);
     }
 
-    .footer-socials {
-      display: flex;
-      gap: 1.25rem;
-    }
-
-    .footer-socials a {
+    .footer-meta {
       font-size: 0.85rem;
       color: var(--text-secondary);
-      transition: var(--transition);
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
     }
 
-    .footer-socials a:hover {
+    .footer-meta a:hover {
       color: var(--text-primary);
     }
 
-    /* ================= 手機版適配 ================= */
+    /* ================= Responsive ================= */
     @media (max-width: 640px) {
       .hero {
         padding: 3.5rem 0 2.5rem;
@@ -344,111 +341,104 @@
 </head>
 <body>
 
-  <!-- 頁首 -->
+  <!-- Header -->
   <header>
     <div class="nav-container">
-      <a href="#" class="logo">STUDIO<span>.</span></a>
+      <a href="#" class="logo">NORTHSTAR<span>.</span></a>
       <nav>
         <ul class="nav-links">
-          <li><a href="#about">簡介</a></li>
-          <li><a href="#portfolio">作品集</a></li>
-          <li><a href="#contact">聯繫</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- 主要內容 -->
+  <!-- Main Content -->
   <main>
-    <!-- 簡易文字介紹 -->
+    <!-- Hero Section -->
     <section id="about" class="hero">
-      <span class="hero-tag">UI/UX 設計 · 前端切版 · 視覺規劃</span>
-      <h1>用精準的視覺與結構，<br>打造高轉化的數位體驗。</h1>
+      <span class="hero-tag">Brand Design · Key Visuals · Front-End UI</span>
+      <h1>Original Visual Assets &amp;<br>Digital Design Portfolio.</h1>
       <p>
-        這裡是我的個人展示空間。專注於網頁介面設計、品牌視覺識別與響應式前端開發。下方精選了近期執行的專案案例，點擊可檢視詳細細節。
+        Independent design studio producing original promotional banners, campaign key visuals, and responsive web interfaces. All displayed artworks are proprietary creations with layered source files retained on file.
       </p>
       <div class="btn-group">
-        <a href="#portfolio" class="btn btn-primary">瀏覽作品集</a>
-        <a href="#contact" class="btn btn-outline">聯繫合作</a>
+        <a href="#portfolio" class="btn btn-primary">Explore Works</a>
+        <a href="#contact" class="btn btn-outline">Copyright &amp; Inquiries</a>
       </div>
     </section>
 
-    <!-- 作品集展示 -->
+    <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio-section">
       <div class="section-header">
-        <h2>精選作品</h2>
+        <h2>Selected Works</h2>
         <div class="filter-tabs" id="filterTabs">
-          <button class="filter-btn active" data-filter="all">全部</button>
-          <button class="filter-btn" data-filter="web">網頁設計</button>
-          <button class="filter-btn" data-filter="visual">主視覺</button>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web UI</button>
+          <button class="filter-btn" data-filter="visual">Key Visual</button>
         </div>
       </div>
 
-      <!-- 作品卡片容器（由 JS 自動生成） -->
+      <!-- Portfolio Grid -->
       <div class="portfolio-grid" id="portfolioGrid"></div>
     </section>
   </main>
 
-  <!-- 頁尾 -->
+  <!-- Footer -->
   <footer id="contact">
     <div class="footer-container">
       <div class="footer-copy">
-        &copy; 2026 STUDIO. All rights reserved.
+        &copy; 2026 Northstar Visual Studio. All rights reserved. New York, NY, USA.
       </div>
-      <div class="footer-socials">
-        <a href="mailto:hello@example.com">Email</a>
-        <a href="#" target="_blank" rel="noopener">Telegram</a>
-        <a href="#" target="_blank" rel="noopener">Behance</a>
+      <div class="footer-meta">
+        <span>DMCA &amp; Licensing: <a href="mailto:copyright@yourdomain.com">copyright@yourdomain.com</a></span>
       </div>
     </div>
   </footer>
 
-  <!-- 數據驅動渲染腳本 -->
+  <!-- Data-Driven Rendering Script -->
   <script>
-    // 1. 作品集資料庫（日後新增或修改只需改這裡）
+    // Replace image filenames with files uploaded to the same repository folder
     const portfolioData = [
       {
-        title: "電商活動著陸頁 (Landing Page)",
-        category: "web",
-        categoryLabel: "網頁設計",
-        description: "針對行動端優化的高轉化活動頁面，整合倒數計時與快速註冊動線。",
-        image: "https://placehold.co/600x375/1e293b/94a3b8?text=Landing+Page",
-        link: "#"
-      },
-      {
-        title: "品牌節慶主視覺與 Banner 規範",
+        title: "Campaign Key Visual 01",
         category: "visual",
-        categoryLabel: "主視覺",
-        description: "建立多語系社群投放素材規範，提升廣告點擊率與品牌識別一致性。",
-        image: "https://placehold.co/600x375/1e293b/94a3b8?text=Key+Visual",
-        link: "#"
+        categoryLabel: "Key Visual",
+        description: "Original promotional banner and campaign key visual layout with layered source files.",
+        image: "banner-01.webp"
       },
       {
-        title: "企業形象官網 RWD 改版",
-        category: "web",
-        categoryLabel: "網頁設計",
-        description: "重構資訊架構與暗色系 UI 風格，大幅縮短首屏載入時間。",
-        image: "https://placehold.co/600x375/1e293b/94a3b8?text=Corporate+Web",
-        link: "#"
-      },
-      {
-        title: "社群短影音與動態海報套件",
+        title: "Campaign Key Visual 02",
         category: "visual",
-        categoryLabel: "主視覺",
-        description: "模組化動態視覺模板，支援快速替換文案與多尺寸輸出。",
-        image: "https://placehold.co/600x375/1e293b/94a3b8?text=Social+Kit",
-        link: "#"
+        categoryLabel: "Key Visual",
+        description: "High-contrast digital display banner designed for multi-format placements.",
+        image: "banner-02.webp"
+      },
+      {
+        title: "Responsive Landing Page UI",
+        category: "web",
+        categoryLabel: "Web UI",
+        description: "Mobile-first web interface layout structured for clear visual hierarchy and speed.",
+        image: "web-01.webp"
+      },
+      {
+        title: "Promotional Graphic Set 03",
+        category: "visual",
+        categoryLabel: "Key Visual",
+        description: "Custom typography and visual composition created as an original studio asset.",
+        image: "banner-03.webp"
       }
     ];
 
-    // 2. 渲染函式
     const grid = document.getElementById("portfolioGrid");
     const filterBtns = document.querySelectorAll(".filter-btn");
 
     function renderPortfolio(filter = "all") {
       grid.innerHTML = "";
-      const filtered = filter === "all" 
-        ? portfolioData 
+      const filtered = filter === "all"
+        ? portfolioData
         : portfolioData.filter(item => item.category === filter);
 
       filtered.forEach(item => {
@@ -462,14 +452,13 @@
             <span class="card-category">${item.categoryLabel}</span>
             <h3 class="card-title">${item.title}</h3>
             <p class="card-desc">${item.description}</p>
-            <a href="${item.link}" class="card-link">檢視專案 &rarr;</a>
+            <a href="${item.image}" target="_blank" rel="noopener" class="card-link">View Original Asset &rarr;</a>
           </div>
         `;
         grid.appendChild(card);
       });
     }
 
-    // 3. 綁定分類篩選事件
     filterBtns.forEach(btn => {
       btn.addEventListener("click", () => {
         filterBtns.forEach(b => b.classList.remove("active"));
@@ -478,7 +467,6 @@
       });
     });
 
-    // 初始載入
     renderPortfolio();
   </script>
 </body>
