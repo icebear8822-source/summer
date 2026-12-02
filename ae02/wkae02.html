@@ -471,34 +471,8 @@
         </div>
       </div>
     </section>
-    <!-- 分類 4（新增 3 張） -->
-    <section class="group-section">
-      <div class="group-header">
-        <h2 class="group-title">04 · Additional Banner Variations</h2>
-        <span class="group-count">3 Banners</span>
-      </div>
-      <p class="group-desc">
-        Extra horizontal banner variations added to this batch for extended display rotations.
-      </p>
-      <div class="banner-grid">
-        <div class="banner-card" onclick="openLightbox('ae02-11.webp', 'ae02-11')">
-          <div class="img-frame"><img src="ae02-11.webp" alt="ae02-11" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae02-11</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae02-12.webp', 'ae02-12')">
-          <div class="img-frame"><img src="ae02-12.webp" alt="ae02-12" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae02-12</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae02-13.webp', 'ae02-13')">
-          <div class="img-frame"><img src="ae02-13.webp" alt="ae02-13" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae02-13</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-      </div>
-    </section>
   </main>
 
-    </section>
-  
   <!-- 燈箱放大預覽 -->
   <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
     <div class="lightbox-box" onclick="event.stopPropagation()">
@@ -573,21 +547,3 @@
   </script>
 </body>
 </html>
-```
-
----
-
-### 二、 首頁 `index.html` 怎麼連到這個 `ae02` 分頁？
-
-在根目錄的 `index.html` 裡，確認兩處都寫對：
-
-1. **`portfolioData` 裡的 `AE888 02` 物件：**
-   ```javascript
-   {
-     title: "AE888 02",
-     category: "visual",
-     categoryLabel: "Key Visual",
-     description: "High-contrast digital display banner designed for multi-format placements.",
-     image: "AE02.webp",
-     url: "ae02/wkae02.html"
-   },
