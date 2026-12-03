@@ -3,86 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Batch AE01 — Promotional Banners | NORTHSTAR.</title>
+  <title>Batch ST01 — Brand Concepts &amp; Banners | NORTHSTAR.</title>
   <style>
-    /* Featured 3-Banner Carousel */
-    .featured-carousel {
-      background: var(--card);
-      border: 2px solid var(--border);
-      border-radius: 18px;
-      padding: 1rem;
-      margin-bottom: 2.5rem;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
-    }
-
-    .carousel-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 0.65rem;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .carousel-tag {
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 0.15rem 0.6rem;
-      border-radius: 999px;
-      font-weight: 600;
-    }
-
-    .carousel-stage {
-      width: 100%;
-      aspect-ratio: 16 / 5;
-      border-radius: 13px;
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: #101218;
-      cursor: pointer;
-    }
-
-    .carousel-stage img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease, opacity 0.25s ease;
-    }
-
-    .carousel-stage:hover img {
-      transform: scale(1.03);
-    }
-
-    .carousel-dots {
-      display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 0.8rem;
-    }
-
-    .carousel-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 999px;
-      border: none;
-      background: #374151;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .carousel-dot.active {
-      width: 24px;
-      background: var(--accent);
-    }
     :root {
       --bg: #0f1115;
       --card: #171a22;
-      --card-hover: #1e2330;
+      --card-hover: #1e2432;
       --border: #2a3040;
       --accent: #60a5fa;
       --accent-soft: rgba(96, 165, 250, 0.14);
-      --pink-glow: rgba(244, 114, 182, 0.28);
+      --gold: #fbbf24;
+      --gold-soft: rgba(251, 191, 36, 0.14);
+      --glow-blue: rgba(96, 165, 250, 0.42);
+      --glow-gold: rgba(251, 191, 36, 0.42);
+      --pink-glow: rgba(244, 114, 182, 0.25);
       --text: #f3f4f6;
       --muted: #9ca3af;
     }
@@ -154,7 +88,7 @@
       background: var(--accent-soft);
     }
 
-    /* Blog Article Container */
+    /* Article Container */
     .article {
       max-width: 1040px;
       margin: 2.5rem auto 4rem;
@@ -195,46 +129,199 @@
       margin-bottom: 2.5rem;
     }
 
-    /* Category Section */
-    .group-section {
+    /* Featured 3-Banner Carousel */
+    .featured-carousel {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 1rem;
       margin-bottom: 3rem;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
     }
 
-    .group-header {
+    .carousel-top {
       display: flex;
-      align-items: baseline;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 0.6rem;
-      padding-bottom: 0.5rem;
-      border-bottom: 1px dashed var(--border);
+      align-items: center;
+      margin-bottom: 0.65rem;
+      font-size: 0.82rem;
+      color: var(--muted);
     }
 
-    .group-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #fff;
-    }
-
-    .group-count {
-      font-size: 0.8rem;
+    .carousel-tag {
       color: var(--accent);
       background: var(--accent-soft);
       padding: 0.15rem 0.6rem;
       border-radius: 999px;
+      font-weight: 600;
     }
 
-    .group-desc {
+    .carousel-stage {
+      width: 100%;
+      aspect-ratio: 16 / 5;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #101218;
+      cursor: pointer;
+    }
+
+    .carousel-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease, opacity 0.25s ease;
+    }
+
+    .carousel-stage:hover img {
+      transform: scale(1.03);
+    }
+
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+
+    .carousel-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: none;
+      background: #374151;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .carousel-dot.active {
+      width: 24px;
+      background: var(--accent);
+    }
+
+    /* Concept / Plan Section */
+    .plan-section {
+      background: linear-gradient(180deg, rgba(23, 26, 34, 0.96), rgba(15, 17, 21, 0.98));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 1.75rem 1.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+    }
+
+    .plan-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 0.55rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .plan-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .plan-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .plan-blue .plan-pill {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+    }
+
+    .plan-gold .plan-pill {
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+    }
+
+    .plan-desc {
       color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 1.25rem;
+      font-size: 0.94rem;
+      margin-bottom: 1.35rem;
     }
 
-    /* Cute Interactive Banner Grid */
-    .banner-grid {
+    /* Logo Showcase Stage */
+    .logo-stage {
+      background: #12151d;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 1.1rem;
+      margin-bottom: 1.5rem;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .plan-blue .logo-stage:hover,
+    .plan-blue .logo-stage:active {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 0 28px var(--glow-blue), 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .plan-gold .logo-stage:hover,
+    .plan-gold .logo-stage:active {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 0 28px var(--glow-gold), 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .logo-frame {
+      width: 100%;
+      max-height: 220px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1a1f2c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem;
+    }
+
+    .logo-frame img {
+      max-width: 100%;
+      max-height: 196px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 8px;
+      transition: transform 0.35s ease, filter 0.35s ease;
+    }
+
+    .logo-stage:hover .logo-frame img {
+      transform: scale(1.04);
+      filter: brightness(1.06);
+    }
+
+    .logo-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.75rem;
+      padding: 0 0.25rem;
+      font-size: 0.86rem;
+    }
+
+    .logo-label {
+      font-weight: 700;
+      color: #f9fafb;
+    }
+
+    /* 3-Banner Row per Concept */
+    .banner-grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1.25rem;
     }
 
@@ -250,11 +337,20 @@
       cursor: pointer;
     }
 
-    .banner-card:hover {
+    .plan-blue .banner-card:hover,
+    .plan-blue .banner-card:active {
       transform: translateY(-5px);
       background: var(--card-hover);
       border-color: #93c5fd;
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35), 0 0 0 4px var(--pink-glow);
+      box-shadow: 0 0 22px var(--glow-blue), 0 12px 24px rgba(0, 0, 0, 0.35), 0 0 0 4px var(--pink-glow);
+    }
+
+    .plan-gold .banner-card:hover,
+    .plan-gold .banner-card:active {
+      transform: translateY(-5px);
+      background: var(--card-hover);
+      border-color: var(--gold);
+      box-shadow: 0 0 22px var(--glow-gold), 0 12px 24px rgba(0, 0, 0, 0.35), 0 0 0 4px rgba(251, 191, 36, 0.2);
     }
 
     .img-frame {
@@ -297,8 +393,14 @@
       font-size: 0.75rem;
       color: var(--accent);
       background: var(--accent-soft);
-      padding: 0.1rem 0.5rem;
+      padding: 0.1rem 0.55rem;
       border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .plan-gold .zoom-hint {
+      color: var(--gold);
+      background: var(--gold-soft);
     }
 
     /* Lightbox Modal for Zooming */
@@ -326,7 +428,7 @@
       border: 2px solid var(--accent);
       border-radius: 18px;
       padding: 1rem;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 0 36px var(--glow-blue), 0 20px 50px rgba(0, 0, 0, 0.65);
       animation: popIn 0.2s ease;
     }
 
@@ -337,9 +439,11 @@
 
     .lightbox-box img {
       width: 100%;
-      height: auto;
+      max-height: 75vh;
+      object-fit: contain;
       border-radius: 12px;
       display: block;
+      margin: 0 auto;
     }
 
     .lightbox-bar {
@@ -372,112 +476,94 @@
   </header>
 
   <main class="article">
-    <span class="badge">BANNER COLLECTION · AE01</span>
-    <h1>Promotional Banner Showcase — Batch AE01</h1>
-    <div class="meta">Updated: Dec 2026 · 13 Original Banner Assets · Layered Source Files Archived</div>
+    <span class="badge">BRAND DIRECTION · ST01</span>
+    <h1>Dual Concept Showcase — Batch ST01</h1>
+    <div class="meta">Updated: Dec 2026 · 2 Brand Marks &amp; 6 Promotional Banners · Layered Source Files Archived</div>
 
     <div class="intro-note">
-      A curated gallery of horizontal promotional banners organized into three layout groups. Hover over any card for a gentle lift and zoom preview, or click any banner to inspect it at full width.
+      Two distinct visual directions for Batch ST01, pairing each logo mark with three matching horizontal campaign banners. Hover or tap any logo stage or banner card for a glow highlight, or click to inspect in full view.
     </div>
-<!-- 3 張 Banner 輪播區 -->
+
+    <!-- 3 張 Banner 輪播區 -->
     <section class="featured-carousel" aria-label="Featured Banners">
       <div class="carousel-top">
         <span class="carousel-tag">FEATURED HIGHLIGHTS</span>
-        <span id="carouselLabel">ae01-01</span>
+        <span id="carouselLabel">st01-01</span>
       </div>
       <div class="carousel-stage" id="carouselStage">
-        <img id="carouselImg" src="ae01-01.webp" alt="Featured Banner" />
+        <img id="carouselImg" src="st01-01.webp" alt="Featured Banner" />
       </div>
       <div class="carousel-dots" id="carouselDots"></div>
     </section>
-    
-    <!-- 分類 1 -->
-    <section class="group-section">
-      <div class="group-header">
-        <h2 class="group-title">01 · Hero &amp; Brand Spotlight Banners</h2>
-        <span class="group-count">4 Banners</span>
+
+    <!-- 方案一：Logo 1 + 3 張 Banner -->
+    <section class="plan-section plan-blue">
+      <div class="plan-header">
+        <h2 class="plan-title">01 · Cobalt Emblem Concept</h2>
+        <span class="plan-pill">LOGO 01 + 3 BANNERS</span>
       </div>
-      <p class="group-desc">
-        Bold crimson-and-gold compositions featuring prominent headlines, character focal points, and high-contrast callout badges.
+      <p class="plan-desc">
+        Cool cobalt-and-crimson visual system anchored by the dimensional blue mark, paired with three high-contrast promotional banners.
       </p>
-      <div class="banner-grid">
-        <div class="banner-card" onclick="openLightbox('ae01-01.webp', 'ae01-01')">
-          <div class="img-frame"><img src="ae01-01.webp" alt="ae01-01" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-01</span><span class="zoom-hint">Zoom +</span></div>
+
+      <div class="logo-stage" onclick="openLightbox('st01-LOGO1.webp', 'st01-LOGO1')">
+        <div class="logo-frame">
+          <img src="st01-LOGO1.webp" alt="st01-LOGO1" loading="lazy" />
         </div>
-        <div class="banner-card" onclick="openLightbox('ae01-02.webp', 'ae01-02')">
-          <div class="img-frame"><img src="ae01-02.webp" alt="ae01-02" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-02</span><span class="zoom-hint">Zoom +</span></div>
+        <div class="logo-caption">
+          <span class="logo-label">st01-LOGO1 · Primary Mark</span>
+          <span class="zoom-hint">Inspect Logo +</span>
         </div>
-        <div class="banner-card" onclick="openLightbox('ae01-06.webp', 'ae01-06')">
-          <div class="img-frame"><img src="ae01-06.webp" alt="ae01-06" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-06</span><span class="zoom-hint">Zoom +</span></div>
+      </div>
+
+      <div class="banner-grid-3">
+        <div class="banner-card" onclick="openLightbox('st01-01.webp', 'st01-01')">
+          <div class="img-frame"><img src="st01-01.webp" alt="st01-01" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-01</span><span class="zoom-hint">Zoom +</span></div>
         </div>
-        <div class="banner-card" onclick="openLightbox('ae01-07.webp', 'ae01-07')">
-          <div class="img-frame"><img src="ae01-07.webp" alt="ae01-07" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-07</span><span class="zoom-hint">Zoom +</span></div>
+        <div class="banner-card" onclick="openLightbox('st01-02.webp', 'st01-02')">
+          <div class="img-frame"><img src="st01-02.webp" alt="st01-02" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-02</span><span class="zoom-hint">Zoom +</span></div>
+        </div>
+        <div class="banner-card" onclick="openLightbox('st01-03.webp', 'st01-03')">
+          <div class="img-frame"><img src="st01-03.webp" alt="st01-03" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-03</span><span class="zoom-hint">Zoom +</span></div>
         </div>
       </div>
     </section>
 
-    <!-- 分類 2 -->
-    <section class="group-section">
-      <div class="group-header">
-        <h2 class="group-title">02 · Campaign &amp; Seasonal Variations</h2>
-        <span class="group-count">5 Banners</span>
+    <!-- 方案二：Logo 2 + 3 張 Banner -->
+    <section class="plan-section plan-gold">
+      <div class="plan-header">
+        <h2 class="plan-title">02 · Metallic Gold Concept</h2>
+        <span class="plan-pill">LOGO 02 + 3 BANNERS</span>
       </div>
-      <p class="group-desc">
-        Layout variations balancing multi-subject visual storytelling, festive accents, and clear hierarchy for campaign rotations.
+      <p class="plan-desc">
+        Warm metallic gold wordmark paired with rich crimson-and-gold campaign layouts for prominent display placements.
       </p>
-      <div class="banner-grid">
-        <div class="banner-card" onclick="openLightbox('ae01-03.webp', 'ae01-03')">
-          <div class="img-frame"><img src="ae01-03.webp" alt="ae01-03" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-03</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae01-04.webp', 'ae01-04')">
-          <div class="img-frame"><img src="ae01-04.webp" alt="ae01-04" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-04</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae01-08.webp', 'ae01-08')">
-          <div class="img-frame"><img src="ae01-08.webp" alt="ae01-08" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-08</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae01-09.webp', 'ae01-09')">
-          <div class="img-frame"><img src="ae01-09.webp" alt="ae01-09" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-09</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae01-13.webp', 'ae01-13')">
-          <div class="img-frame"><img src="ae01-13.webp" alt="ae01-13" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-13</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 分類 3 -->
-    <section class="group-section">
-      <div class="group-header">
-        <h2 class="group-title">03 · Community &amp; Promo Formats</h2>
-        <span class="group-count">4 Banners</span>
+      <div class="logo-stage" onclick="openLightbox('st01-LOGO2.webp', 'st01-LOGO2')">
+        <div class="logo-frame">
+          <img src="st01-LOGO2.webp" alt="st01-LOGO2" loading="lazy" />
+        </div>
+        <div class="logo-caption">
+          <span class="logo-label">st01-LOGO2 · Gold Mark</span>
+          <span class="zoom-hint">Inspect Logo +</span>
+        </div>
       </div>
-      <p class="group-desc">
-        Clean horizontal adaptations tailored for community announcements and recurring promotional placements.
-      </p>
-      <div class="banner-grid">
-        <div class="banner-card" onclick="openLightbox('ae01-05.webp', 'ae01-05')">
-          <div class="img-frame"><img src="ae01-05.webp" alt="ae01-05" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-05</span><span class="zoom-hint">Zoom +</span></div>
+
+      <div class="banner-grid-3">
+        <div class="banner-card" onclick="openLightbox('st01-04.webp', 'st01-04')">
+          <div class="img-frame"><img src="st01-04.webp" alt="st01-04" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-04</span><span class="zoom-hint">Zoom +</span></div>
         </div>
-        <div class="banner-card" onclick="openLightbox('ae01-10.webp', 'ae01-10')">
-          <div class="img-frame"><img src="ae01-10.webp" alt="ae01-10" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-10</span><span class="zoom-hint">Zoom +</span></div>
+        <div class="banner-card" onclick="openLightbox('st01-05.webp', 'st01-05')">
+          <div class="img-frame"><img src="st01-05.webp" alt="st01-05" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-05</span><span class="zoom-hint">Zoom +</span></div>
         </div>
-        <div class="banner-card" onclick="openLightbox('ae01-11.webp', 'ae01-11')">
-          <div class="img-frame"><img src="ae01-11.webp" alt="ae01-11" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-11</span><span class="zoom-hint">Zoom +</span></div>
-        </div>
-        <div class="banner-card" onclick="openLightbox('ae01-12.webp', 'ae01-12')">
-          <div class="img-frame"><img src="ae01-12.webp" alt="ae01-12" loading="lazy" /></div>
-          <div class="banner-caption"><span class="banner-code">ae01-12</span><span class="zoom-hint">Zoom +</span></div>
+        <div class="banner-card" onclick="openLightbox('st01-06.webp', 'st01-06')">
+          <div class="img-frame"><img src="st01-06.webp" alt="st01-06" loading="lazy" /></div>
+          <div class="banner-caption"><span class="banner-code">st01-06</span><span class="zoom-hint">Zoom +</span></div>
         </div>
       </div>
     </section>
@@ -508,11 +594,12 @@
     function closeLightbox(e) {
       if (e.target.id === "lightbox") hideLightbox();
     }
-    // 任選 3 張你要輪播的 Banner（可自行改成 ae01-02.webp、ae01-06.webp 等）
+
+    // 3 張輪播 Banner（st01 批次）
     const featuredBanners = [
-      { src: "ae01-01.webp", label: "ae01-01" },
-      { src: "ae01-03.webp", label: "ae01-03" },
-      { src: "ae01-07.webp", label: "ae01-07" }
+      { src: "st01-01.webp", label: "st01-01" },
+      { src: "st01-03.webp", label: "st01-03" },
+      { src: "st01-04.webp", label: "st01-04" }
     ];
 
     let currentSlide = Math.floor(Math.random() * featuredBanners.length);
@@ -553,7 +640,15 @@
     setInterval(() => {
       renderSlide(currentSlide + 1);
     }, 3500);
-    
   </script>
 </body>
 </html>
+```[cite: 20, 21]
+
+---
+
+### 套用與首頁連結對照
+
+* **上傳／貼上位置：** 在 GitHub 打開 `summer / st01 / wkae04.html`，將原本內容全選刪除並貼上上方程式碼後按 **Commit changes**[cite: 21]。
+* **首頁連結設定：** 在根目錄 `index.html` 的 `portfolioData` 裡，將 `ST666 01` 的 `url` 設為 `"st01/wkae04.html"`（並確認卡片連結使用 `${item.url}`）[cite: 21]。
+* **發光互動：** 方案一滑過或點入會呈現藍色發光，方案二滑過或點入會呈現金色發光，點擊任一 LOGO 或 Banner 都會開啟燈箱放大檢視[cite: 20, 21]。
